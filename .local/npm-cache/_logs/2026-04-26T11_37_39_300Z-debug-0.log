@@ -1,0 +1,18 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.17.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\8769588572979912\.npmrc
+5 silly config load:file:D:\POS\.npmrc
+6 silly config load:file:D:\POS\.appdata\npm\etc\npmrc
+7 verbose title npm exec expo config --type public
+8 verbose argv "exec" "--" "expo" "config" "--type" "public"
+9 verbose logfile logs-max:10 dir:D:\POS\.local\npm-cache\_logs\2026-04-26T11_37_39_300Z-
+10 verbose logfile D:\POS\.local\npm-cache\_logs\2026-04-26T11_37_39_300Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\8769588572979912
+13 verbose os Windows_NT 10.0.26200
+14 verbose node v22.17.1
+15 verbose npm  v10.9.2
+16 verbose exit 0
+17 info ok

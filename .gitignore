@@ -1,0 +1,43 @@
+node_modules/
+.npm-cache/
+.expo/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+veda
+web-build/
+
+# macOS
+.DS_Store
+
+# iOS
+ios/build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+
+# Android
+android/build/
+android/.gradle
+android/app/build/
+android/app/src/main/assets/
+.idea/
+*.iml
+local.properties

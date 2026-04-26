@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "ShopSetu POS",
+    "slug": "shopsetu-pos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f6f8fb"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.shopsetu.pos",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow ShopSetu POS to choose item photos.",
+          "cameraPermission": "Allow ShopSetu POS to capture item photos."
+        }
+      ]
+    ]
+  }
+}
